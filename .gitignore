@@ -1,0 +1,59 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# --- Виртуальные окружения ---
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# --- Тестирование и покрытие (pytest) ---
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
+
+# --- Настройки IDE и редакторов ---
+# VS Code
+.vscode/
+# PyCharm
+.idea/
+*.iml
+# Прочее
+*.swp
+*.swo
+*~
+.DS_Store
+
+# --- Логи и базы данных ---
+*.log
+*.sqlite3
+db.sqlite3
